@@ -1,0 +1,1 @@
+{"version":3,"file":"WhatsApp.d.ts","sourceRoot":"","sources":["../src/WhatsApp.ts"],"names":[],"mappings":"AAAA,OAAO,KAAK,EAAE,gBAAgB,EAAE,MAAM,oBAAoB,CAAC;AAC3D,OAAO,KAAK,EAAE,OAAO,EAAE,MAAM,WAAW,CAAC;AAEzC,qBAAa,QAAS,YAAW,gBAAgB;IAC/C,MAAM,CAAC,OAAO,EAAE,OAAO,EAAE,QAAQ,EAAE,MAAM,GAAG,IAAI,CAE/C;CACF"}
